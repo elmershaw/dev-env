@@ -5,9 +5,6 @@ if [[ -n "$HOMEBREW_PREFIX" && -d "$HOMEBREW_PREFIX/opt/rustup/bin" ]]; then
 fi
 
 zsh_config="$HOME/.config/zsh"
-if [[ -d "$zsh_config/completions" ]]; then
-  fpath=("$zsh_config/completions" "${fpath[@]}")
-fi
 if [[ -r "$zsh_config/antidote/antidote.zsh" ]]; then
   export ANTIDOTE_HOME="$zsh_config/bundles"
   export ZSH="$ANTIDOTE_HOME/github.com/ohmyzsh/ohmyzsh"
