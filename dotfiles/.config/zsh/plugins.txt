@@ -1,0 +1,7 @@
+getantidote/use-omz
+ohmyzsh/ohmyzsh path:functions kind:fpath
+ohmyzsh/ohmyzsh path:completions kind:fpath
+ohmyzsh/ohmyzsh path:lib
+ohmyzsh/ohmyzsh path:plugins/git
+zsh-users/zsh-autosuggestions
+zsh-users/zsh-syntax-highlighting

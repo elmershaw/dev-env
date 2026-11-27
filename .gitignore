@@ -1,0 +1,7 @@
+.DS_Store
+Brewfile.raw
+.env
+.env.*
+*.keychain*
+*.p12
+*.pem
