@@ -51,12 +51,6 @@ npx --yes skills@1.8.1 add DietrichGebert/ponytail --global --agent universal --
 playwright-cli install --skills=agents --global
 ```
 
-Install Karpathy's guidelines if you want them.
-
-```sh
-npx --yes skills@1.8.1 add multica-ai/andrej-karpathy-skills --global --agent universal --skill karpathy-guidelines
-```
-
 ## 3. Connect your agent
 
 - Merge `~/.agents/AGENTS.md` into the instructions file your agent reads. Use
