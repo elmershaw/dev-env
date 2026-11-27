@@ -37,18 +37,21 @@ Install the upstream skills into the same shared directory with
 
 ```sh
 npx --yes skills@1.8.1 add mattpocock/skills --global --agent universal --skill \
-  ask-matt code-review codebase-design diagnosing-bugs \
-  domain-modeling grill-me grill-with-docs grilling \
-  handoff implement implement-spec improve-codebase-architecture loop-me \
-  migrate-to-shoehorn pr prototype research retro \
-  scaffold-exercises setup-matt-pocock-skills setup-pre-commit setup-ts-deep-modules tdd \
-  teach to-questionnaire to-spec to-tickets triage \
-  wait-what wayfinder wizard writing-beats writing-for-agents \
-  writing-fragments writing-shape
+  code-review codebase-design diagnosing-bugs domain-modeling \
+  grill-with-docs grilling handoff pr research retro \
+  setup-matt-pocock-skills tdd writing-for-agents
 npx --yes skills@1.8.1 add GoogleChrome/modern-web-guidance --global --agent universal --skill modern-web-guidance
 npx --yes skills@1.8.1 add vercel-labs/skills --global --agent universal --skill find-skills
 npx --yes skills@1.8.1 add DietrichGebert/ponytail --global --agent universal --skill ponytail
 playwright-cli install --skills=agents --global
+```
+
+Use `npx --yes skills@1.8.1 add mattpocock/skills --list` to find specialized
+skills. Install them individually as needed. This command installs
+`migrate-to-shoehorn`.
+
+```sh
+npx --yes skills@1.8.1 add mattpocock/skills --global --agent universal --skill migrate-to-shoehorn
 ```
 
 ## 3. Connect your agent
