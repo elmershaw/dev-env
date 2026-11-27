@@ -93,3 +93,12 @@ repository-specific Worktrunk config can stay with its projects.
 Keep any personal credentials and local data in their appropriate stores.
 Create fresh credentials on the new Mac and use an approved handoff for
 company repositories and integrations.
+
+## Check changes before committing
+
+From the repository root, run this command to check the Brewfile, Zsh startup
+files, shell snippets, and local links.
+
+```sh
+python3 check-restore.py
+```
