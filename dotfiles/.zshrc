@@ -14,6 +14,8 @@ if [[ -r "$zsh_config/antidote/antidote.zsh" ]]; then
   antidote load "$zsh_config/plugins.txt"
 fi
 
+alias ll='eza -l'
+
 if command -v pyenv >/dev/null; then
   eval "$(command pyenv init - zsh)"
 fi
