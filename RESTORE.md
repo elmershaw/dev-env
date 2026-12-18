@@ -5,19 +5,33 @@ default macOS and Zsh settings paths. If a destination file already exists,
 compare and merge it with the copy here. The copy commands ask before replacing
 an existing file.
 
-## 1. Install the tools
+## Before returning the old Mac
+
+**CheatSheet** needs a separate backup. Its original download page is gone.
+In Finder, open Applications, select `CheatSheet.app`, and choose **File →
+Compress**. Save the ZIP with your personal backups. On the new Mac, expand
+the archive, move the app to Applications, and check that it launches.
+
+## 1. Install the tools and apps
 
 Install Apple's command-line developer tools with `xcode-select --install`.
 Install Homebrew and follow its shell setup instructions so `brew` is available.
+
+Review the [Brewfile](Brewfile) before installing. Remove any casks you want
+to skip from your local copy. To keep the App Store edition of Dropzone 4,
+remove `cask "dropzone"` and reinstall it from the [Mac App Store](https://apps.apple.com/app/id1485052491).
 
 ```sh
 brew bundle install --file=Brewfile --no-upgrade
 brew bundle check --file=Brewfile --no-upgrade
 ```
 
-Remove casks from a local copy of the Brewfile if you prefer to skip an editor or
-OrbStack. The Brewfile tracks package names. Homebrew chooses the versions it
-currently provides.
+Homebrew installs Dia as `thebrowsercompany-dia` and Dropzone 4 as `dropzone`.
+It selects the versions currently available.
+
+For **boringNotch**, download `boringNotch.dmg` from the
+[developer's latest release](https://github.com/TheBoredTeam/boring.notch/releases/latest),
+open it, and drag the app to Applications.
 
 ## 2. Restore Zsh, Ghostty, and Vim
 
